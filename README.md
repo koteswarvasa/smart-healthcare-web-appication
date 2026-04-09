@@ -96,7 +96,8 @@ src/main/resources
 ### 1️⃣ Clone the Repository
 
 
-git clone https://github.com/koteswarvasa/smart-hospital-management-system.git
+git clone https://github.com/koteswarvasa/smart-healthcare-web-appication
+
 cd smart-hospital-management-system
 
 ### 2️⃣ Configure Database
