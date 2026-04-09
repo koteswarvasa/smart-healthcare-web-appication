@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Error</title>
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+          
+          <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5 text-center">
+    <h2 class="text-danger">Something went wrong ❌</h2>
+    <p th:text="${errorMessage}"></p>
+
+    <a href="/login" class="btn btn-primary">Go Home</a>
+</div>
+
+<script th:src="@{/js/script.js}"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Appointments</title>
+</head>
+
+<body>
+
+<h2>All Appointments</h2>
+
+<table border="1">
+
+<tr>
+    <th>ID</th>
+    <th>Date</th>
+    <th>Patient</th>
+    <th>Doctor</th> <!-- ✅ Added -->
+    <th>Status</th>
+</tr>
+
+<tr th:each="a : ${appointments}">
+    <td th:text="${a.id}"></td>
+    <td th:text="${a.appointmentDate}"></td>
+    <td th:text="${a.patient.name}"></td>
+    <td th:text="${a.doctor.name}"></td> <!-- ✅ Added -->
+    <td th:text="${a.status}"></td>
+</tr>
+
+</table>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>My Billing</title>
+
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <h2 class="text-center text-primary mb-4">My Billing Details</h2>
+
+    <div class="card shadow-lg p-4">
+
+        <!-- Bill Info -->
+        <div class="row">
+            <div class="col-md-6">
+                <p><strong>Bill ID:</strong> <span th:text="${bill.id}"></span></p>
+                <p><strong>Amount:</strong> ₹ <span th:text="${bill.amount}"></span></p>
+            </div>
+
+            <div class="col-md-6">
+                <p>
+                    <strong>Status:</strong>
+                    <span th:text="${bill.paymentStatus}"
+                          th:classappend="${bill.paymentStatus == 'PAID'} ? 'text-success' : 'text-danger'">
+                    </span>
+                </p>
+
+                <p>
+                    <strong>Patient:</strong>
+                    <span th:text="${bill.patient.name}"></span>
+                </p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Buttons -->
+        <div class="text-center">
+
+            <!-- Pay Button -->
+            <a th:if="${bill.paymentStatus != 'PAID'}"
+               th:href="@{/billing/pay(billId=${bill.id})}"
+               class="btn btn-success mr-2">
+                Pay Now
+            </a>
+
+            <!-- Paid Badge -->
+            <button th:if="${bill.paymentStatus == 'PAID'}"
+                    class="btn btn-outline-success mr-2" disabled>
+                Paid ✔
+            </button>
+
+            <!-- Back Button -->
+            <a th:href="@{/dashboard}" class="btn btn-secondary">
+                Back
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script th:src="@{/js/script.js}"></script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Book Appointment</title>
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+          
+          <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+    <div class="card p-4 shadow">
+
+        <h3 class="text-center text-warning">Book Appointment</h3>
+
+        <form th:action="@{/appointments/save}" method="post">
+
+            <div class="form-group">
+                <label>Select Patient</label>
+                <select name="patientId" class="form-control">
+                    <option th:each="p : ${patients}"
+                            th:value="${p.id}"
+                            th:text="${p.name}">
+                    </option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Select Doctor</label>
+                <select name="doctorId" class="form-control">
+                    <option th:each="d : ${doctors}"
+                            th:value="${d.id}"
+                            th:text="${d.name}">
+                    </option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Date</label>
+                <input type="date" name="appointmentDate" class="form-control">
+            </div>
+
+            <button class="btn btn-warning btn-block">
+                Book Appointment
+            </button>
+
+        </form>
+    </div>
+</div>
+
+<script th:src="@{/js/script.js}"></script>
+</body>
+</html>

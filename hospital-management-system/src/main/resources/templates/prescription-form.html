@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Prescription</title>
+</head>
+<body>
+
+<h2>Add Prescription</h2>
+
+<form th:action="@{/prescriptions/save}" th:object="${prescription}" method="post">
+
+    <!-- Hidden Appointment ID -->
+    <input type="hidden" th:field="*{appointment.id}" />
+
+    <label>Medicines:</label><br>
+    <input type="text" th:field="*{medicines}" placeholder="Enter medicines" required/>
+    <br><br>
+
+    <label>Notes:</label><br>
+    <textarea th:field="*{notes}" placeholder="Enter notes"></textarea>
+    <br><br>
+
+    <button type="submit">Save Prescription</button>
+
+</form>
+
+</body>
+</html>

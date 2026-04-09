@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Hospital Management System</title>
+
+    <!-- Bootstrap 4 -->
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+          
+          <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+	<div class="text-right mb-3">
+    	<a href="/logout" class="btn btn-danger">Logout</a>
+	</div>
+    <div class="text-center">
+        <h1 class="text-primary">🏥 Hospital Management System</h1>
+        <p class="lead">Manage Patients, Doctors, Appointments and Billing</p>
+    </div>
+
+    <div class="row mt-4">
+
+        <div class="col-md-4">
+            <a href="/patients/register" class="btn btn-primary btn-block p-3">
+                👤 Register Patient
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a href="/doctors/add" class="btn btn-success btn-block p-3">
+                🧑‍⚕️ Add Doctor
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a href="/appointments/book" class="btn btn-warning btn-block p-3">
+                📅 Book Appointment
+            </a>
+        </div>
+
+    </div>
+</div>
+
+<script th:src="@{/js/script.js}"></script>
+</body>
+</html>

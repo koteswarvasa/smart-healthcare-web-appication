@@ -1,0 +1,149 @@
+@charset "UTF-8";
+
+/* 🌐 General Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #eef2f3, #ffffff);
+}
+
+/* 🏥 Header */
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+/* 📦 Card Styling */
+.card {
+    border-radius: 15px;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* 🔘 Buttons */
+.btn {
+    border-radius: 10px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+}
+
+/* 🎯 Custom Colors */
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+}
+
+.btn-success {
+    background-color: #28a745;
+    border: none;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border: none;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+}
+
+/* 📋 Table Styling */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: #343a40;
+    color: white;
+}
+
+/* 🧾 Form Inputs */
+.form-control {
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+/* 🎯 Center Content */
+.container {
+    max-width: 900px;
+}
+
+/* 💰 Billing Highlight */
+.text-danger {
+    font-weight: bold;
+}
+
+/* ❌ Error Page */
+.text-danger {
+    color: #dc3545 !important;
+}
+
+/* 🧑‍⚕️ Icons spacing */
+a.btn {
+    margin-bottom: 10px;
+}
+
+/* 🌈 Smooth Transitions */
+* {
+    transition: all 0.2s ease-in-out;
+}
+
+/* 🌈 Background Gradient */
+.bg-gradient {
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+}
+
+/* 🧾 Register Card */
+.register-card {
+    width: 400px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.9);
+}
+
+/* ✨ Input focus effect */
+.form-control:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 8px rgba(40, 167, 69, 0.3);
+}
+
+/* 🚀 Button hover */
+.btn-success:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+/* 🔐 Login Card */
+.login-card {
+    width: 400px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.9);
+}
+
+/* 🌈 Gradient background (shared) */
+
+
+/* ✨ Input focus */
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+}
+
+/* 🚀 Button hover */
+.btn-primary:hover {
+    transform: scale(1.05);
+}

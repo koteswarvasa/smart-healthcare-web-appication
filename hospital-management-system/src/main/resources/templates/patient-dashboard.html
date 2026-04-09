@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Patient Dashboard</title>
+
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center">
+        <h2>
+            Welcome, <span th:text="${patient.name}"></span> 👋
+        </h2>
+
+        <form th:action="@{/logout}" method="post">
+            <button class="btn btn-danger">Logout</button>
+        </form>
+    </div>
+
+    <!-- Options -->
+    <div class="row mt-4">
+
+        <div class="col-md-4">
+            <a th:href="@{/appointments/book}"
+               class="btn btn-warning btn-block p-3">
+                📅 Book Appointment
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a th:href="@{/appointments/my}"
+               class="btn btn-primary btn-block p-3">
+                📋 My Appointments
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a th:href="@{/billing/my}"
+               class="btn btn-success btn-block p-3">
+                💰 My Bills
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

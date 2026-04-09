@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Admin Dashboard - HMS</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <!-- Top Bar -->
+    <div class="d-flex justify-content-between mb-4">
+        <h2 class="text-primary">🛠️ Admin Dashboard</h2>
+        <form th:action="@{/logout}" method="post">
+    <button class="btn btn-danger">Logout</button>
+</form>
+    </div>
+
+    <!-- Welcome -->
+    <div class="text-center mb-4">
+        <h4>Welcome Admin 👨‍💼</h4>
+        <p class="text-muted">Manage entire hospital system</p>
+    </div>
+
+    <!-- Dashboard Cards -->
+    <div class="row">
+
+        <!-- Manage Doctors -->
+        <div class="col-md-3 mb-3">
+            <a href="/admin/doctors" class="btn btn-success btn-block p-4">
+                🧑‍⚕️ Manage Doctors
+            </a>
+        </div>
+
+        <!-- Manage Patients -->
+        <div class="col-md-3 mb-3">
+            <a href="/admin/patients" class="btn btn-primary btn-block p-4">
+                👤 Manage Patients
+            </a>
+        </div>
+
+        <!-- View Appointments -->
+        <div class="col-md-3 mb-3">
+            <a href="/appointments/all" class="btn btn-warning btn-block p-4">
+                📅 All Appointments
+            </a>
+        </div>
+
+        <!-- View Prescriptions -->
+        <div class="col-md-3 mb-3">
+            <a href="/admin/prescriptions" class="btn btn-info btn-block p-4">
+                💊 Prescriptions
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Optional Stats Section -->
+    <div class="row mt-5 text-center">
+
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h5>Total Doctors</h5>
+                <h3 th:text="${doctorCount}">0</h3>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h5>Total Patients</h5>
+                <h3 th:text="${patientCount}">0</h3>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h5>Total Appointments</h5>
+                <h3 th:text="${appointmentCount}">0</h3>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script th:src="@{/js/script.js}"></script>
+
+</body>
+</html>

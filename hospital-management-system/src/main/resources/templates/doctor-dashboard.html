@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Doctor Dashboard</title>
+
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <div class="d-flex justify-content-between">
+        <h2 class="text-success">🧑‍⚕️ Doctor Dashboard</h2>
+        
+        <h3>Welcome, Dr. <span th:text="${username}"></span> 👋</h3>
+
+        <form th:action="@{/logout}" method="post">
+            <button class="btn btn-danger">Logout</button>
+        </form>
+    </div>
+
+    <div class="row mt-4">
+
+        <div class="col-md-6">
+            <a th:href="@{/appointments/all}" 
+               class="btn btn-warning btn-block p-3">
+                📅 View All Appointments
+            </a>
+        </div>
+
+        <div class="col-md-6">
+            <a th:href="@{/prescriptions/add}" 
+               class="btn btn-primary btn-block p-3">
+                🧾 Add Prescription
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

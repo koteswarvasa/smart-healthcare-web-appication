@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Prescriptions</title>
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4">
+
+    <h2 class="text-info">💊 Prescriptions</h2>
+
+    <a href="/admin/dashboard" class="btn btn-secondary mb-3">⬅ Back</a>
+
+    <table class="table table-bordered table-striped">
+        <thead class="thead-dark">
+        <tr>
+            <th>ID</th>
+            <th>Medicines</th>
+            <th>Notes</th>
+            <th>Appointment ID</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr th:each="p : ${prescriptions}">
+            <td th:text="${p.id}"></td>
+            <td th:text="${p.medicines}"></td>
+            <td th:text="${p.notes}"></td>
+            <td th:text="${p.appointment.id}"></td>
+        </tr>
+        </tbody>
+    </table>
+
+</div>
+</body>
+</html>
